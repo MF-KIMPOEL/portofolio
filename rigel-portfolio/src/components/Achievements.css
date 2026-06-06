@@ -1,0 +1,46 @@
+.page-achievements { min-height: 100vh; }
+
+.ach-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.ach-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.75rem;
+  transition: border-color 0.25s;
+}
+.ach-card:hover { border-color: var(--border2); }
+.ach-card--full { grid-column: 1 / -1; }
+
+.ach-icon {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  line-height: 1;
+}
+
+.ach-title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+  letter-spacing: -0.2px;
+}
+
+.ach-desc {
+  font-size: 13.5px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+@media (max-width: 680px) {
+  .ach-grid { grid-template-columns: 1fr; }
+  .ach-card--full { grid-column: 1; }
+}
+
+@media (max-width: 480px) {
+  .section { padding: 3.5rem 1.25rem; }
+}
